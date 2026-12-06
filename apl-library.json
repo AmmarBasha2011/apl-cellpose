@@ -1,0 +1,20 @@
+{
+  "name": "cellpose",
+  "package": "cellpose",
+  "version": "1.0.0",
+  "title": "مكتبة cellpose — مكتبة cellpose للغة APL للغة APL",
+  "description": "مكتبة cellpose للغة APL. كلمات عربية للغة APL تلف حزمة cellpose.",
+  "entry": "cellpose_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cellpose"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cellpose"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cellpose"
+}
