@@ -3,7 +3,7 @@
  "package": "cellpose",
  "version": "1.0.0",
  "title": "مكتبة cellpose للغة APL",
- "description": "مكتبة cellpose للغة APL. كلمات عربية للغة APL تلف حزمة cellpose.",
+ "description": "تقسيم الخلايا في الصور بأسماء عربية: رسم الحدود والأقراص وتحويل الإحداثيات.",
  "entry": "cellpose_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
